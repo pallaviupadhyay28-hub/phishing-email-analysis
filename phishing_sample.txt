@@ -1,0 +1,22 @@
+From: "Amazon Support" <support@amaz0n-help.example>
+Reply-To: claim.prize@freemail.example
+Subject: URGENT! Your account will be blocked today
+
+Dear Customer,
+
+Your account have a problem. Verify you password
+within 24 hours or it will be blocked.
+
+Click here: www.amazon.example/verify
+(real link: hxxp://203.0.113[.]10/login)
+
+-----------------------PHISHING INDICATORS----------------------------
+
+1. From: support@amaz0n-help.example
+Reply-To: claim.prize@freemail.example
+
+2. Subject: URGENT! Your account will be blocked today
+
+Verify you password within 24 hours or it will be blocked.
+
+3. 2. Reply-To alag hai: reply kisi aur (free mail) address pe jayega.
